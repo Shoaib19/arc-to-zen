@@ -1,0 +1,13 @@
+/* proj_arc — Arc-style yellow frame around local dev pages. */
+
+@-moz-document domain("localhost"), domain("127.0.0.1"), domain("0.0.0.0"), domain("[::1]") {
+  :root::after {
+    content: "" !important;
+    position: fixed !important;
+    inset: 0 !important;
+    border: 3px solid #ffc700 !important;
+    pointer-events: none !important;
+    z-index: 2147483647 !important;
+    display: block !important;
+  }
+}

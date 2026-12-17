@@ -1,0 +1,11 @@
+# Personal data: your Arc tabs + icons, session backups. Never commit.
+data/
+backups/
+
+# Built from your own Arc.app by icons/build-arc-icons.sh (Arc's logo isn't ours to share).
+icons/arc.*
+icons/googly-arc.*
+icons/party-arc.*
+
+__pycache__/
+.DS_Store

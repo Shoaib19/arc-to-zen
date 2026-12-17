@@ -1,0 +1,11 @@
+/* proj_arc — Zen UI tweaks (symlinked into the profile's chrome/ folder). */
+
+/* Two-finger swipe between spaces should also work over the empty sidebar area below the tabs.
+   In single-toolbar mode Zen makes the whole sidebar a window-drag region (inherited from :root);
+   only tabs opt out. On macOS a drag region swallows the trackpad swipe, so opt the whole tab list
+   out. Trade-off: the window can't be moved by grabbing that empty area (the top bar still works). */
+#tabbrowser-tabs,
+#tabbrowser-tabs zen-workspace,
+#tabbrowser-tabs .zen-workspace-empty-space {
+  -moz-window-dragging: no-drag !important;
+}

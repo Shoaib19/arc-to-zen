@@ -1,0 +1,4 @@
+{
+  "zen-toggle-pin-tab": { "modifiers": "accel", "key": "D" },
+  "addBookmarkAsKb": { "modifiers": "accel,shift", "key": "D" }
+}
