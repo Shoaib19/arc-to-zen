@@ -21,6 +21,7 @@ remove all of it with one command.
 | **Cmd+W** on a pinned tab | Closes it but keeps it pinned (reset to its pinned URL), jumps to your most recent open tab, and keeps it out of the Ctrl+Tab tray until you open it again. Nothing open? You get Zen's blank screen, like Arc. |
 | Closing a **Favorite** | Goes back to the most recent tab in the space you're in (Zen used to jump somewhere random). |
 | **Archive** | Tabs you haven't looked at for 1 hour are unloaded to save memory; unpinned tabs idle for 12 hours are closed. Both times can be changed. |
+| **Cmd+click** a link | Opens it in a background tab; you stay on the page you're reading. |
 | **Cmd+D** pins a tab | Same as Arc (Cmd+Shift+D bookmarks). |
 | **Yellow frame on localhost** | Local dev pages (`localhost`, `127.0.0.1`, …) get Arc's yellow border. |
 | **Pinned tab order + icons** after importing from Arc | Optional one-time fix: puts your pinned tabs and folders back in Arc's order and uses Arc's favicons. |

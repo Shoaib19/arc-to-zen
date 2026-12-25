@@ -12,6 +12,9 @@ user_pref("zen.ctrlTab.show-pending-tabs", true);
 // to the most recent open tab (Arc behaviour). chrome/JS/ctrltab-hide-closed.uc.js keeps it out of Ctrl+Tab.
 user_pref("zen.pinned-tab-manager.close-shortcut-behavior", "reset-unload-switch");
 
+// Cmd+click / middle-click a link: open it in a background tab and stay on the current page (Arc behaviour).
+user_pref("browser.tabs.loadInBackground", true);
+
 // Load chrome/userContent.css (yellow frame on localhost pages).
 user_pref("toolkit.legacyUserProfileCustomizations.stylesheets", true);
 
